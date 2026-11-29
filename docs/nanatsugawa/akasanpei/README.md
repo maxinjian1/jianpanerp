@@ -1,19 +1,14 @@
 # 赤三兵ペンダント（AKA-SANPEI）
 
-## 新案：チャート線ディスク（2026-11-29 用户「产品用修改这样的风格」、確認待ち）
-![v5](chart-disc-v5-compare.jpg)
+## 現行：赤三兵 メダイユ（チャート線版、2026-11-29 用户「这个可以、替换」・出品中）
+![front](chart-disc-v5-compare.jpg)
 
-- 2026-11-29 用户「按照这个角度比例」：**v5** はアイコンの頂点座標で線稿を描き、Gemini で質感を付けた。目視測定で角度は約 54/13/64° に対し 57/11/67°。
+- 梨地の円板（約 20mm、K18）にアイコンと同じ比率のチャート線（短い上げ→緩い下げ→急騰）を角形ルビーで。裏はサテン仕上げ＋刻印。
+- 出品画像：`chart/01-front.jpg`, `worn.png`, `gift.png`, `04-back.jpg`, `promo-tokyo/02-square-1200.jpg`。差し替え：`tools/nanatsugawa/update-akasanpei-chart.mjs`（旧内容は `tools/nanatsugawa/out/akasanpei-before.json`）。
+- 宣伝画像：`promo-tokyo/`（`tools/nanatsugawa/akasanpei-tokyo.py`）。`promo-medal/` と `listing/` は旧デザイン、使わない。
+- **原価・製作可否は未確認**（工房見積が必要）。検討過程：`chart-disc-v1〜v5`。
 
-![A / B](chart-disc-AB.jpg)
-
-- 2026-11-29 用户「红线下面短 上涨趋势明显」：A＝`chart-disc-v3`（下の 2 区間を短く）、B＝`chart-disc-v4`（急騰が大きい、細い磨き縁あり）。
-
-- 金継ぎ ディスクペンダントの作り（平らな円板・梨地・磨いた縁の溝）に、右肩上がりのチャート線（3 区間）を角形ルビーで。
-- `chart-disc-v1.png` は線の形の初稿。Gemini で作成した設計イメージ。
-- **まだ出品ページ・宣伝画像は旧（実心円牌・3 本の棒）のまま。**
-
-## 現行方案：赤三兵 メダイユ（実心円牌、2026-11-29 用户「用实心圆牌」）
+## 旧案：赤三兵 メダイユ（実心円牌、2026-11-29 用户「用实心圆牌」）
 ![表裏](round-front-back.jpg)
 
 - 約 20mm の K18 円牌。表は槌目地にルビー 3 本（チャネルセッティング）と右上がりの川線、裏は鏡面でロゴ・記念日を刻印。
@@ -23,7 +18,7 @@
 - 宣伝画像：`promo-medal/`（`tools/nanatsugawa/akasanpei-promo.py medal`）。`promo/` は旧バー型。
 - 規格・下の v1〜v3 は旧案の記録。
 
-## v3（2026-11-29）— 现行方案
+## v3（2026-11-29）— 旧案
 ![v3](akasanpei-v3.png)
 
 - 底座从对称弧改为**S 形川线**：左端低，中间下凹，往右端上升（右肩上がり）。三条红宝石阳线不变，链只连底座两端。

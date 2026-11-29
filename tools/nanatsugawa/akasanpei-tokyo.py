@@ -8,7 +8,7 @@ D = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "docs", 
 R = os.path.join(D, "akasanpei")
 OUT = os.path.join(R, "promo-tokyo"); os.makedirs(OUT, exist_ok=True)
 BG = os.path.join(D, "pixabay", "originals", "H-pixabay-8650941.jpg")
-CUT = os.path.join(OUT, "medal-cutout.png")
+CUT = os.path.join(R, "chart", "front-cutout.png")
 F = r"C:\Windows\Fonts"
 def font(n, s): return ImageFont.truetype(os.path.join(F, n), s)
 MIN, MINR, GOT = "yumindb.ttf", "yumin.ttf", "YuGothM.ttc"
@@ -16,7 +16,7 @@ IVORY, GOLD, RED, GREY = "#F6F2EC", "#D4AE72", "#FF5C74", "#C4C0B8"
 NOTE = "※ 縁起物です。投資の成果を保証するものではありません。画像はイメージです。"
 
 if not os.path.exists(CUT):
-    remove(Image.open(os.path.join(R, "round-front-solid.png")).convert("RGB"), session=new_session("birefnet-general")).save(CUT)
+    remove(Image.open(os.path.join(R, "chart", "front.png")).convert("RGB"), session=new_session("birefnet-general")).save(CUT)
 med = Image.open(CUT).convert("RGBA")
 
 def background(w, h, focus_x, focus_y):
@@ -34,20 +34,20 @@ def shade(c, fn, horizontal):
     g.putdata([int(255 * max(0, min(1, fn(i)))) for i in range(n)])
     c.paste(Image.new("RGB", c.size, (5, 8, 14)), (0, 0), g.resize(c.size))
 
-def pendant(c, cx, k):
-    # 画像上端＝鎖がキャンバス上端から下がる。cx はメダルの中心 x
+def pendant(c, cx, cy, k):
+    # (cx, cy) はディスクの中心
     p = med.resize((round(med.width * k), round(med.height * k)), Image.LANCZOS)
     box = p.getchannel("A").point(lambda a: 255 if a > 128 else 0).crop((0, p.height // 2, p.width, p.height)).getbbox()
     x = cx - (box[0] + box[2]) // 2
-    cy = p.height // 2 + box[3] - (box[2] - box[0]) // 2   # メダル中心 y
     r = (box[2] - box[0]) // 2
+    y = cy - (p.height // 2 + box[3] - r)
     glow = Image.new("L", c.size, 0)
     ImageDraw.Draw(glow).ellipse((cx - r * 1.25, cy - r * 1.25, cx + r * 1.25, cy + r * 1.25), fill=150)
     c.paste(Image.new("RGB", c.size, (255, 196, 120)), (0, 0), glow.filter(ImageFilter.GaussianBlur(r * 0.45)).point(lambda v: v * 0.55))
     sh = Image.new("L", c.size, 0)
-    sh.paste(p.getchannel("A"), (x + 10, 22))
+    sh.paste(p.getchannel("A"), (x + 10, y + 22))
     c.paste(Image.new("RGB", c.size, (0, 0, 0)), (0, 0), sh.filter(ImageFilter.GaussianBlur(16)).point(lambda v: v * 0.55))
-    c.paste(p, (x, 0), p)
+    c.paste(p, (x, y), p)
 
 def save(c, name):
     c.save(os.path.join(OUT, name), quality=93)
@@ -57,7 +57,7 @@ def save(c, name):
 c = background(1920, 1080, 0.5, 0.25)
 shade(c, lambda x: 0.86 * (1250 - x) / 800, True)
 shade(c, lambda y: 0.75 * (y - 880) / 180, False)
-pendant(c, 1410, 1.22)
+pendant(c, 1410, 560, 1.12)
 d = ImageDraw.Draw(c); x = 96
 d.text((x, 96), "NANATSUGAWA", font=font("YuGothB.ttc", 30), fill=GOLD)
 d.text((x, 160), "赤三兵 メダイユ", font=font(MIN, 92), fill=IVORY)
@@ -73,7 +73,7 @@ save(c, "01-wide-1920x1080.jpg")
 # 正方形 1200×1200（SNS 用）
 c = background(1200, 1200, 0.12, 0.0)
 shade(c, lambda y: 0.9 * (y - 600) / 300, False)
-pendant(c, 600, 1.02)
+pendant(c, 600, 480, 0.9)
 d = ImageDraw.Draw(c)
 d.text((60, 56), "NANATSUGAWA", font=font("YuGothB.ttc", 26), fill=GOLD)
 d.text((600, 820), "今夜は、右肩上がりに乾杯。", font=font(MIN, 58), fill=IVORY, anchor="ma")
