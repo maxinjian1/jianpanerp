@@ -17,7 +17,7 @@ GOT = ["YuGothM.ttc"]
 GOTB = ["YuGothB.ttc"]
 INK, GOLD, RED, IVORY = "#151515", "#B8925A", "#A3122A", "#F6F2EC"
 
-PRICE = "¥128,800"
+PRICE = "¥288,000"
 NOTE = "※ 縁起物です。投資の成果を保証するものではありません。画像はイメージです。"
 
 def cover(im, w, h):
