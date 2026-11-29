@@ -4,6 +4,7 @@
 ![front](chart-disc-v5-compare.jpg)
 
 - 梨地の円板（約 20mm、K18）にアイコンと同じ比率のチャート線（短い上げ→緩い下げ→急騰）を角形ルビーで。裏はサテン仕上げ＋刻印。
+- **説明文・SEO は旧版のまま**（用户「描述不要换」）。`update-akasanpei-chart.mjs` は説明も書き換えるので再実行しない。
 - 出品画像：`chart/01-front.jpg`, `worn.png`, `gift.png`, `04-back.jpg`, `promo-tokyo/02-square-1200.jpg`。差し替え：`tools/nanatsugawa/update-akasanpei-chart.mjs`（旧内容は `tools/nanatsugawa/out/akasanpei-before.json`）。
 - 宣伝画像：`promo-tokyo/`（`tools/nanatsugawa/akasanpei-tokyo.py`）。`promo-medal/` と `listing/` は旧デザイン、使わない。
 - **原価・製作可否は未確認**（工房見積が必要）。検討過程：`chart-disc-v1〜v5`。
