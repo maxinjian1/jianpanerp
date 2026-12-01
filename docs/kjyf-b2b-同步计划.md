@@ -1,17 +1,17 @@
 # kjyf B2B → Shopify 同期計画
 
-生成：2026-11-29T21:32:08.790Z（`node tools/kjyf-b2b/sync.mjs plan`）。基準＝view 0（0=日文站, 2=B2B）・上架中。タイトル・説明は同じ good_id の view 0（日本語原文）。画像は変更しない。
+生成：2026-11-30T21:32:07.294Z（`node tools/kjyf-b2b/sync.mjs plan`）。基準＝view 0（0=日文站, 2=B2B）・上架中。タイトル・説明は同じ good_id の view 0（日本語原文）。画像は変更しない。
 
 ## 集計
 
 | 項目 | 件数 |
 |---|---|
-| backup | tools\kjyf-b2b\out\shopify-backup-2026-11-29T21-32-08.json |
-| b2bGoods | 1179 |
+| backup | tools\kjyf-b2b\out\shopify-backup-2026-11-30T21-32-07.json |
+| b2bGoods | 1176 |
 | shopifyProducts | 1213 |
-| update | 1155 |
-| updateDraftKept | 247 |
-| draft | 27 |
+| update | 1152 |
+| updateDraftKept | 245 |
+| draft | 28 |
 | create | 36 |
 | hold | 2 |
 | b2bDuplicate | 283 |
@@ -20,15 +20,15 @@
 | manual | 24 |
 | productsPriceChanged | 70 |
 | variantsPriceChanged | 252 |
-| titleChanged | 1142 |
-| descChanged | 1103 |
-| stockUntrackedNow | 3754 |
-| stockZero | 762 |
+| titleChanged | 1139 |
+| descChanged | 1100 |
+| stockUntrackedNow | 3748 |
+| stockZero | 772 |
 
 - update は status を変えない（現在 DRAFT のもの、W杯等 IP で DRAFT にした 6 件を含めて、DRAFT のまま）。
 - 在庫：現在 Shopify は在庫を追跡していない（tracked=false）。アプリに在庫スコープが無いため在庫同期は既定 OFF（`--stock` で有効）。stockZero は B2B 在庫 0 の SKU 数（参考）。
 
-## draft（基準ビューに無い → DRAFT）（27 件、先頭 50）
+## draft（基準ビューに無い → DRAFT）（28 件、先頭 50）
 
 | handle | 現在 | タイトル | SKU |
 |---|---|---|---|
@@ -47,6 +47,7 @@
 | 折りたたみ式布団収納ケース-蓋-ファスナー-取っ手付き-大容量-3サイズ-yb- | ACTIVE | 【布団収納ケース】折りたたみ・大容量・ダブルファスナーでホコリ防止・衣替えの衣類整理に | AMZ-co-SNX-GRAY-01,AMZ-co-SNX-GRAY-02,AM |
 | 前開き収納ボックス-46l-キャスター付き-積み重ね可能-フタ付きコンテナ-s- | ACTIVE | 前開き収納ボックス 46L キャスター付き・積み重ね可能 フタ付きコンテナ | S-12-A,S-12-B,S-12-C |
 | 小型全自動洗濯機-5-2kg-縦型-チャイルドロック-予約機能付き-ホワイト-e | ACTIVE | 【全自動洗濯機・5.2kg・小型縦型】一人暮らし・8コース・予約・チャイルドロック・部屋干しモード | ES314009AAA |
+| 卓球台-国際規格サイズ-セパレート式-折りたたみ-キャスター付-ネット-ラケット | ACTIVE | 卓球台 国際規格サイズ セパレート式 折りたたみ キャスター付 ネット・ラケット・球付 SA3173 | SA317302AAA |
 | ロフトベッド-シングル-デスク-コンセント-収納付き-耐荷重150kg-北欧風- | ACTIVE | ロフトベッド シングル デスク・コンセント・収納付き 耐荷重150kg 北欧風 スチール製 SA30 | SA308461AAA |
 | 透明シリコン製コーナーガード-両面テープ付き-5m-d-53 | ACTIVE | 透明シリコン製コーナーガード 両面テープ付き 5m | D-53-A |
 | 布団クリーナー-ダニ対策-掃除機-uv除菌-温風機能-ダストセンサー搭載-15k | ACTIVE | 布団クリーナー ダニ対策 掃除機 UV除菌・温風機能・ダストセンサー搭載 15Kpa吸引 500Wた | Jimmy-WB81 |
@@ -233,7 +234,7 @@
 |---|---|
 | チェック柄-長袖パジャマ-上下セット-前開き-子ども用-春秋冬-yb-05 | JJ009-1, JJ008-1, JJ007-1, JJ006-1, JJ005-1, JJ004-1 |
 
-## タイトル変更（1142 件、先頭 50）
+## タイトル変更（1139 件、先頭 50）
 
 | 旧 | 新 |
 |---|---|
