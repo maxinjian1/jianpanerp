@@ -40,3 +40,4 @@
 | 2026-12-07 | 1169 | 5 | [39657](https://www.kuajingyifan.com/ja-JP/p/39657/-) [39656](https://www.kuajingyifan.com/ja-JP/p/39656/-) [39655](https://www.kuajingyifan.com/ja-JP/p/39655/-) [39654](https://www.kuajingyifan.com/ja-JP/p/39654/-) [39653](https://www.kuajingyifan.com/ja-JP/p/39653/-) |
 | 2026-12-08 | 1160 | 0 | - |
 | 2026-12-10 | 1155 | 0 | - |
+| 2026-12-13 | 1131 | 5 | [39662](https://www.kuajingyifan.com/ja-JP/p/39662/-) [39661](https://www.kuajingyifan.com/ja-JP/p/39661/-) [39660](https://www.kuajingyifan.com/ja-JP/p/39660/-) [39659](https://www.kuajingyifan.com/ja-JP/p/39659/-) [39658](https://www.kuajingyifan.com/ja-JP/p/39658/-) |
