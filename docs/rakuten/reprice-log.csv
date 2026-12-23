@@ -1447,3 +1447,6 @@ time,spu,mn,action,old_min,new_min,result,error
 2026-12-22T01:14:23.530Z,GB-04,GB-04,lower,2485,,notfound,
 2026-12-22T01:14:24.645Z,TB-04,TB-04,raise,4914,,notfound,
 2026-12-22T01:14:26.944Z,141350,141350,raise,5540,6180,ok,
+2026-12-23T01:02:34.276Z,AB-03,AB-03,lower,2947,,notfound,
+2026-12-23T01:02:35.337Z,GB-04,GB-04,lower,2485,,notfound,
+2026-12-23T01:02:36.421Z,TB-04,TB-04,raise,4914,,notfound,
