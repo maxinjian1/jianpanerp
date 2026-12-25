@@ -1,12 +1,12 @@
 # kjyf B2B → Shopify 同期計画
 
-生成：2026-12-23T21:32:09.478Z（`node tools/kjyf-b2b/sync.mjs plan`）。基準＝view 0（0=日文站, 2=B2B）・上架中。タイトル・説明は同じ good_id の view 0（日本語原文）。画像は変更しない。
+生成：2026-12-24T21:32:22.432Z（`node tools/kjyf-b2b/sync.mjs plan`）。基準＝view 0（0=日文站, 2=B2B）・上架中。タイトル・説明は同じ good_id の view 0（日本語原文）。画像は変更しない。
 
 ## 集計
 
 | 項目 | 件数 |
 |---|---|
-| backup | tools\kjyf-b2b\out\shopify-backup-2026-12-23T21-32-09.json |
+| backup | tools\kjyf-b2b\out\shopify-backup-2026-12-24T21-32-22.json |
 | b2bGoods | 1104 |
 | shopifyProducts | 1260 |
 | update | 1121 |
@@ -22,8 +22,8 @@
 | variantsPriceChanged | 319 |
 | titleChanged | 1110 |
 | descChanged | 1072 |
-| stockUntrackedNow | 3661 |
-| stockZero | 895 |
+| stockUntrackedNow | 3662 |
+| stockZero | 897 |
 
 - update は status を変えない（現在 DRAFT のもの、W杯等 IP で DRAFT にした 6 件を含めて、DRAFT のまま）。
 - 在庫：現在 Shopify は在庫を追跡していない（tracked=false）。アプリに在庫スコープが無いため在庫同期は既定 OFF（`--stock` で有効）。stockZero は B2B 在庫 0 の SKU 数（参考）。
@@ -43,6 +43,7 @@
 | 折りたたみミニベロ自転車-16インチ-6段変速-vブレーキ-kmy | ACTIVE | 折りたたみミニベロ自転車 16インチ 6段変速 Vブレーキ KMY | KMY16-B,KMY16-G |
 | クリスマスソックス-4足セット-ずれ落ちにくい-柔らか厚手であたたかい-yygh | ACTIVE | クリスマスソックス 4足セット ずれ落ちにくい 柔らか厚手であたたかい YYGH | YYGH-01-A |
 | 猫用ドーム型ベッド-ふんわり半閉鎖型ハウス-滑り止め付き-zb-03 | ACTIVE | 猫用ドーム型ベッド ふんわり半閉鎖型ハウス 滑り止め付き | ZB-03-A,ZB-03-B,ZB-03-C |
+| のり不要の分割タイプつけまつげ-ナチュラル仕上がり-ピンセット付き-tanjm- | ACTIVE | のり不要の分割タイプつけまつげ ナチュラル仕上がり・ピンセット付き TANJM-GHK | TANJM-GHK |
 | 北海道産-ゆめぴりか-5kg-令和7年産-一等米-ふっくら甘み-冷めても美味しい | ACTIVE | 北海道産 ゆめぴりか 5kg 令和7年産 一等米 ふっくら甘み 冷めても美味しい白米 | GYSQHJ-03-A |
 | ピクニックマット-200-200cm-大判レジャーシート-撥水-アルミ裏地-折り | ACTIVE | 【レジャーシート 200×200cm 大判】ピクニックマット・アルミ裏地・撥水・収納袋付き・キャンプ | LMXDQA04421 |
 | オーバル型セラミックダイニングテーブル-耐熱-耐傷セラミック天板-モダンデザイン | ACTIVE | オーバル型セラミックダイニングテーブル 耐熱・耐傷セラミック天板 モダンデザイン 小スペース対応 食 | stqi-table-002-cbs-120,stqi-table-002-cb |
@@ -81,7 +82,6 @@
 | 布団クリーナー-ダニ対策-掃除機-uv除菌-温風機能-ダストセンサー搭載-15k | ACTIVE | 布団クリーナー ダニ対策 掃除機 UV除菌・温風機能・ダストセンサー搭載 15Kpa吸引 500Wた | Jimmy-WB81 |
 | モンテッソーリ知育玩具-大工さんごっこ-工具おもちゃ-はめこみ組み立て-54ピー | ACTIVE | モンテッソーリ知育玩具 大工さんごっこ 工具おもちゃ はめこみ組み立て 54ピース | B0DWG4HKJF |
 | across-rainbow-モンテッソーリ式-大工さんごっこ-お道具箱知育玩具 | ACTIVE | Across Rainbow モンテッソーリ式 大工さんごっこ お道具箱知育玩具 29ピース | B0CF9Z88DZ |
-| across-rainbow-にんじんのおもちゃ-赤ちゃんの知育玩具-0歳からの | ACTIVE | Across Rainbow にんじんのおもちゃ 赤ちゃんの知育玩具 0歳からの指先遊び | B0CFJLNMVP |
 
 ## create（基準ビューにあり Shopify に無い）（2 件、先頭 50）
 

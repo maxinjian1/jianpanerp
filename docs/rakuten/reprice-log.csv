@@ -1453,3 +1453,7 @@ time,spu,mn,action,old_min,new_min,result,error
 2026-12-24T00:59:05.385Z,AB-03,AB-03,lower,2947,,fail,"GET AB-03 http 401 GA0001:Un-Authorised"
 2026-12-24T00:59:06.413Z,GB-04,GB-04,lower,2485,,fail,"GET GB-04 http 401 GA0001:Un-Authorised"
 2026-12-24T00:59:07.532Z,C-10-4,C-10-4,raise,4280,,fail,"GET C-10-4 http 401 GA0001:Un-Authorised"
+2026-12-25T01:07:07.854Z,AB-03,AB-03,lower,2947,,fail,"GET AB-03 http 401 GA0001:Un-Authorised"
+2026-12-25T01:07:08.902Z,GB-04,GB-04,lower,2485,,fail,"GET GB-04 http 401 GA0001:Un-Authorised"
+2026-12-25T01:07:10.016Z,BB-05,BB-05,lower,5342,,fail,"GET BB-05 http 401 GA0001:Un-Authorised"
+2026-12-25T01:07:11.128Z,C-10-4,C-10-4,raise,4280,,fail,"GET C-10-4 http 401 GA0001:Un-Authorised"
